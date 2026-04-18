@@ -1,0 +1,62 @@
+<div class="checkout-page section-container">
+  <h2 class="page-title mb-4">إتمام الطلب</h2>
+
+  <div class="row">
+    <!-- Delivery Form -->
+    <div class="col-lg-7 mb-4">
+      <div class="form-card">
+        <h4 class="mb-3">بيانات التوصيل</h4>
+        <form [formGroup]="deliveryForm" (ngSubmit)="onSubmit()">
+          <div class="mb-3">
+            <label class="form-label">الاسم بالكامل</label>
+            <input formControlName="name" class="form-control" placeholder="أدخل اسمك">
+            <div class="error-msg"
+                 *ngIf="deliveryForm.get('name')?.touched && deliveryForm.get('name')?.invalid">
+              الاسم مطلوب (3 حروف على الأقل)
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">العنوان</label>
+            <textarea formControlName="address" class="form-control" rows="3"
+                      placeholder="أدخل عنوان التوصيل بالتفصيل"></textarea>
+            <div class="error-msg"
+                 *ngIf="deliveryForm.get('address')?.touched && deliveryForm.get('address')?.invalid">
+              العنوان مطلوب (10 حروف على الأقل)
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">رقم الهاتف</label>
+            <input formControlName="phone" class="form-control" placeholder="01xxxxxxxxx">
+            <div class="error-msg"
+                 *ngIf="deliveryForm.get('phone')?.touched && deliveryForm.get('phone')?.invalid">
+              رقم هاتف صحيح مطلوب (11 رقم يبدأ بـ 01)
+            </div>
+          </div>
+
+          <button type="submit" class="btn-golden w-100 py-2"
+                  [disabled]="deliveryForm.invalid">
+            تأكيد الطلب
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="col-lg-5">
+      <div class="summary-card">
+        <h4 class="mb-3">ملخص الطلب</h4>
+        <div *ngFor="let item of cartItems" class="summary-item d-flex justify-content-between mb-2">
+          <span>{{ item.product.name }} x{{ item.quantity }}</span>
+          <span>{{ item.product.price * item.quantity }} جـم</span>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-between fw-bold">
+          <span>الإجمالي (شامل الضريبة)</span>
+          <span>{{ total }} جـم</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

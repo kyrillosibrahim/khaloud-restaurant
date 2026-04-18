@@ -1,0 +1,290 @@
+@use 'variables' as *;
+
+.top-bar {
+  background-color: $white;
+  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+
+  .logo-img { height: 50px; }
+
+  .top-link {
+    color: $text-dark;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color 0.3s;
+    &:hover { color: $golden-orange; }
+    i { margin-left: 4px; }
+  }
+
+  .phone-number { font-weight: 700; }
+}
+
+// Search bar
+.search-bar {
+  background: $white;
+  border-bottom: 2px solid $golden-orange;
+  padding: 12px 0;
+  position: relative;
+  z-index: 1001;
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+
+  .search-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .search-input {
+      flex: 1;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 15px;
+      font-family: 'Cairo', sans-serif;
+      outline: none;
+      &:focus { border-color: $golden-orange; }
+    }
+
+    .search-close {
+      background: none;
+      border: none;
+      font-size: 20px;
+      color: $medium-gray;
+      cursor: pointer;
+      &:hover { color: $danger; }
+    }
+  }
+
+  .search-results {
+    background: $white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-top: 8px;
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .search-result-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    cursor: pointer;
+    border-bottom: 1px solid #f5f5f5;
+    transition: background 0.2s;
+    &:hover { background: #fdf6e9; }
+
+    .search-thumb {
+      width: 50px;
+      height: 50px;
+      border-radius: 6px;
+      object-fit: cover;
+    }
+
+    .search-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .search-name { font-size: 14px; font-weight: 600; }
+    .search-price { font-size: 13px; color: $golden-orange; font-weight: 700; }
+
+    .btn-sm { padding: 4px 16px; font-size: 12px; }
+  }
+
+  .search-empty {
+    text-align: center;
+    padding: 20px;
+    color: $medium-gray;
+    font-size: 14px;
+  }
+}
+
+.mobile-top-bar {
+  background-color: $white;
+  border-bottom: 1px solid #eee;
+
+  .logo-img-mobile { height: 40px; }
+
+  .lang-btn {
+    color: $text-dark;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .hamburger-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: $text-dark;
+    cursor: pointer;
+  }
+}
+
+.main-nav {
+  background-color: $brown-dark;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: $header-shadow;
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+
+  .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+
+    li .nav-link-item {
+      display: block;
+      padding: 12px 16px;
+      color: $white;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.3s;
+      white-space: nowrap;
+      &:hover { background-color: $golden-orange; }
+    }
+  }
+
+  .nav-list-mobile {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+
+    li .nav-link-item {
+      display: block;
+      padding: 10px 12px;
+      color: $white;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 0.3s;
+      &:hover { background-color: $golden-orange; }
+    }
+  }
+
+  .cart-link {
+    position: relative;
+    color: $white;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.3s;
+    &:hover { background-color: $golden-orange; }
+
+    .cart-badge-icon {
+      position: absolute;
+      top: 2px;
+      right: 6px;
+      background-color: $golden-orange;
+      color: $white;
+      font-size: 7px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cart-text { font-size: 13px; }
+  }
+}
+
+// Offcanvas
+.offcanvas-menu {
+  display: none;
+  &.open { display: block; }
+
+  .offcanvas-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1050;
+  }
+
+  .offcanvas-content {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100%;
+    background: $white;
+    z-index: 1051;
+    overflow-y: auto;
+    box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+
+    .offcanvas-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      border-bottom: 1px solid #eee;
+      h5 { margin: 0; font-weight: 700; }
+      .btn-close-menu {
+        background: none;
+        border: none;
+        font-size: 20px;
+        cursor: pointer;
+        color: $text-dark;
+      }
+    }
+
+    .mobile-search {
+      .form-control {
+        font-family: 'Cairo', sans-serif;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+
+      .search-results {
+        margin-top: 8px;
+        border: 1px solid #eee;
+        border-radius: 8px;
+        max-height: 200px;
+        overflow-y: auto;
+      }
+
+      .search-result-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px;
+        cursor: pointer;
+        border-bottom: 1px solid #f5f5f5;
+        &:hover { background: #fdf6e9; }
+        .search-thumb { width: 36px; height: 36px; border-radius: 4px; object-fit: cover; }
+        .search-name { font-size: 13px; }
+      }
+    }
+
+    .offcanvas-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      li a {
+        display: block;
+        padding: 14px 20px;
+        color: $text-dark;
+        font-weight: 600;
+        border-bottom: 1px solid #f0f0f0;
+        transition: all 0.3s;
+        &:hover { background-color: $golden-orange; color: $white; }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+<!-- Top Bar -->
+<div class="top-bar d-none d-lg-block">
+  <div class="container d-flex align-items-center justify-content-between">
+    <div class="d-flex align-items-center gap-3">
+      <a class="top-link"><i class="fas fa-headset"></i> تسجيل الدخول</a>
+      <a class="top-link"><i class="fas fa-map-marker-alt"></i> الفروع</a>
+      <a class="top-link"><i class="fas fa-phone"></i> خدمة العملاء</a>
+      <span class="top-link phone-number"><i class="fas fa-phone-alt"></i> 16194</span>
+    </div>
+    <a routerLink="/home" class="logo-link">
+      <img src="assets/images/logo.png" alt="خلود" class="logo-img">
+    </a>
+    <div class="d-flex align-items-center gap-3">
+      <a class="top-link"><i class="fas fa-download"></i> تحميل منيو خلود</a>
+      <a class="top-link" (click)="toggleSearch()"><i class="fas fa-search"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Search Bar -->
+<div class="search-bar" *ngIf="showSearch">
+  <div class="container">
+    <div class="search-input-wrapper">
+      <input type="text"
+             [(ngModel)]="searchQuery"
+             (input)="onSearch()"
+             placeholder="ابحث عن منتج..."
+             class="search-input"
+             autofocus>
+      <button class="search-close" (click)="toggleSearch()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="search-results" *ngIf="searchResults.length > 0">
+      <div *ngFor="let p of searchResults" class="search-result-item" (click)="goToProduct(p)">
+        <img [src]="p.image" [alt]="p.name" class="search-thumb">
+        <div class="search-info">
+          <span class="search-name">{{ p.name }}</span>
+          <span class="search-price" *ngIf="p.price > 0">{{ p.price }} جـم</span>
+          <span class="search-price" *ngIf="p.priceLabel">{{ p.priceLabel }}</span>
+        </div>
+        <button class="btn-golden btn-sm" *ngIf="p.price > 0"
+                (click)="addToCart(p); $event.stopPropagation()">أضف</button>
+      </div>
+    </div>
+    <div class="search-empty" *ngIf="searchQuery.length >= 2 && searchResults.length === 0">
+      لا توجد نتائج
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Top Bar -->
+<div class="mobile-top-bar d-lg-none d-flex align-items-center justify-content-between px-3 py-2">
+  <span class="lang-btn">English</span>
+  <a routerLink="/home">
+    <img src="assets/images/logo.png" alt="خلود" class="logo-img-mobile">
+  </a>
+  <button class="hamburger-btn" (click)="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </button>
+</div>
+
+<!-- Navigation Bar -->
+<nav class="main-nav">
+  <div class="container d-flex align-items-center justify-content-between">
+    <ul class="nav-list d-none d-lg-flex">
+      <li *ngFor="let cat of categories">
+        <a [routerLink]="cat.fragment ? ['/category', cat.fragment] : ['/home']"
+           class="nav-link-item">{{ cat.label }}</a>
+      </li>
+    </ul>
+
+    <ul class="nav-list-mobile d-lg-none d-flex">
+      <li *ngFor="let cat of categories">
+        <a [routerLink]="cat.fragment ? ['/category', cat.fragment] : ['/home']"
+           class="nav-link-item">{{ cat.label }}</a>
+      </li>
+    </ul>
+
+    <a routerLink="/cart" class="cart-link">
+      <span class="cart-badge-icon" *ngIf="cartCount > 0">
+        <i class="fas fa-exclamation"></i>
+      </span>
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-text">جـم {{ cartTotal }}</span>
+    </a>
+  </div>
+</nav>
+
+<!-- Mobile Offcanvas Menu -->
+<div class="offcanvas-menu" [class.open]="isMenuOpen">
+  <div class="offcanvas-overlay" (click)="toggleMenu()"></div>
+  <div class="offcanvas-content">
+    <div class="offcanvas-header-bar">
+      <h5>القائمة</h5>
+      <button class="btn-close-menu" (click)="toggleMenu()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <!-- Search in mobile -->
+    <div class="mobile-search px-3 py-2">
+      <input type="text"
+             [(ngModel)]="searchQuery"
+             (input)="onSearch()"
+             placeholder="ابحث عن منتج..."
+             class="form-control">
+      <div class="search-results" *ngIf="searchResults.length > 0">
+        <div *ngFor="let p of searchResults" class="search-result-item" (click)="goToProduct(p); toggleMenu()">
+          <img [src]="p.image" [alt]="p.name" class="search-thumb">
+          <span class="search-name">{{ p.name }}</span>
+        </div>
+      </div>
+    </div>
+    <ul class="offcanvas-nav">
+      <li *ngFor="let cat of categories">
+        <a [routerLink]="cat.fragment ? ['/category', cat.fragment] : ['/home']"
+           (click)="toggleMenu()">{{ cat.label }}</a>
+      </li>
+    </ul>
+  </div>
+</div>

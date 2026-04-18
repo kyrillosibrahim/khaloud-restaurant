@@ -1,0 +1,30 @@
+@use 'variables' as *;
+
+.mobile-cart-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: $golden-orange;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+
+  .cart-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    color: $white;
+    font-weight: 600;
+    font-size: 14px;
+
+    i {
+      font-size: 18px;
+    }
+
+    .divider {
+      opacity: 0.7;
+    }
+  }
+}

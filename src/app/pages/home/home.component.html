@@ -1,0 +1,36 @@
+<div *ngIf="isLoaded">
+  <app-hero-swiper></app-hero-swiper>
+
+  <div class="section-container">
+    <app-product-section
+      title="عروض خلود"
+      categoryKey="offers"
+      [showDiscount]="true"
+      [showAddButton]="true"
+      [limit]="5">
+    </app-product-section>
+
+    <app-bestseller-section></app-bestseller-section>
+
+    <app-product-section
+      title="صوانى وسرافيس خلود"
+      categoryKey="trays"
+      [showAddButton]="true"
+      [limit]="5">
+    </app-product-section>
+
+    <app-product-section
+      title="مشويات اللحوم"
+      categoryKey="grilled"
+      [showAddButton]="false"
+      [limit]="5">
+    </app-product-section>
+
+    <app-product-section
+      title="سندوتشات خلود"
+      categoryKey="sandwiches"
+      [showAddButton]="true"
+      [limit]="5">
+    </app-product-section>
+  </div>
+</div>

@@ -1,0 +1,560 @@
+[
+  {
+    "id": 1,
+    "name": "ربع شيش طاووق + ارزاصفر + سلطة",
+    "description": "250 جرام شيش طاووق يقدم مع أرز بسمتي أصفر وسلطة",
+    "price": 186,
+    "oldPrice": 218,
+    "image": "assets/images/offer/shish-tawook-rice-salad.jpg",
+    "category": "offers",
+    "hasDiscount": true,
+    "discountPercent": 15
+  },
+  {
+    "id": 2,
+    "name": "ربع فيليه + ارز بسمتي مسلوق + سلطة",
+    "description": "250 جرام فراخ فيليه مشويه يقدم مع ارز بسمتي مسلوق و سلطة",
+    "price": 189,
+    "oldPrice": 222,
+    "image": "assets/images/offer/fillet-basmati-rice-salad.jpg",
+    "category": "offers",
+    "hasDiscount": true,
+    "discountPercent": 15
+  },
+  {
+    "id": 3,
+    "name": "وجبة ربع كفتة + أرز بالشعرية +ملوخية +سلطة",
+    "description": "250 جرام كفته لحمه تقدم مع ارز بالشعريه وملوخيه وسلطة",
+    "price": 262,
+    "oldPrice": 374,
+    "image": "assets/images/offer/kofta-shaariya-molokhia-salad.jpg",
+    "category": "offers",
+    "hasDiscount": true,
+    "discountPercent": 30
+  },
+  {
+    "id": 4,
+    "name": "ربع كفتة لحم + ارز اصفر + سلطة",
+    "description": "250 جرام كفتة لحمه تقدم مع ارز بسمتي اصفر وسلطة",
+    "price": 220,
+    "oldPrice": 314,
+    "image": "assets/images/offer/kofta-yellow-rice-salad.jpg",
+    "category": "offers",
+    "hasDiscount": true,
+    "discountPercent": 30
+  },
+  {
+    "id": 5,
+    "name": "وجبة 1 حواوشي",
+    "description": "وجبة حواوشي من خلود",
+    "price": 94,
+    "oldPrice": 133,
+    "image": "assets/images/offer/hawawshi-meal.jpg",
+    "category": "offers",
+    "hasDiscount": true,
+    "discountPercent": 30
+  },
+  {
+    "id": 6,
+    "name": "كفتة خلود",
+    "description": "أشهر أطباق خلود تقدم الكفته المشويه المصنوعه من أجود انواع اللحوم بخلطته السريه مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/bestseler/kofta.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 7,
+    "name": "نص فرخه مشويه",
+    "description": "نصف فرخه بالعضم مشويه على طريقه خلود تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 205,
+    "image": "assets/images/bestseler/half-grilled-chicken.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 8,
+    "name": "مفروم كندوز 500 جرام",
+    "description": "لحم مفروم، لحم فائق الجودة، غير متبل",
+    "price": 240,
+    "image": "assets/images/bestseler/minced-beef-500g.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 9,
+    "name": "موزة فرن ضاني بالشعرية بالكاجو",
+    "description": "موزه ضاني مطهوه في الفرن تقدم على شعريه بالكاجو تقدم مع أختيارك من السلطة",
+    "price": 585,
+    "image": "assets/images/bestseler/lamb-shank-shaariya-cashew.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 10,
+    "name": "فطيره محشيه بلح",
+    "description": "محشيه بلح مع نسبه بسيطه قشطه ويضاف عليها شربات بعد التسويه من12 ل14 قطعه",
+    "price": 180,
+    "image": "assets/images/bestseler/dates-pie.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 11,
+    "name": "نصف فرخه متبلة",
+    "description": "متبلة جاهزة للشوى",
+    "price": 165,
+    "image": "assets/images/bestseler/half-marinated-chicken.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 12,
+    "name": "ساندوتش كباب",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 166,
+    "image": "assets/images/bestseler/kebab.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 13,
+    "name": "لوح كتف ضاني بالشعرية",
+    "description": "لوح كتف ضاني متبل بخلطه خلود السريه مطهو ببطىء في الفرن تقدم مع الشعريه و الكاجو",
+    "price": 680,
+    "image": "assets/images/bestseler/lamb-shoulder-shaariya.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 14,
+    "name": "كفتة ارز 400 جرام",
+    "description": "كفتة ارز 400 جرام",
+    "price": 135,
+    "image": "assets/images/bestseler/rice-kofta-400g.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 15,
+    "name": "سجق بالصلصة",
+    "description": "عبارة عن سجق منشوح وبصل وفلفل الوان مع اضافة صلصه بيخرج معاه2 عيش",
+    "price": 160,
+    "image": "assets/images/bestseler/sausage-sauce.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 16,
+    "name": "برجر بقرى 500 جرام",
+    "description": "برجر بقرى 500 جرام",
+    "price": 205,
+    "image": "assets/images/bestseler/beef-burger-500g.jpg",
+    "category": "bestsellers",
+    "hasDiscount": false
+  },
+  {
+    "id": 17,
+    "name": "ورقه لحمه مع الخضار بالفرن",
+    "description": "مع الخضار بالفرن تكفى 4 اشخاص زمن التحضيير ساعتين",
+    "price": 1350,
+    "image": "assets/images/soani/baked-meat-vegetables.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 18,
+    "name": "سرفيس ورق عنب",
+    "description": "سرفيس ورق عنب",
+    "price": 420,
+    "image": "assets/images/soani/vine-leaves-service.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 19,
+    "name": "صينية صغيرة ارز خلطة",
+    "description": "صنيه أرز بسمتي بالكبد تكفي من 5ل6 افراد",
+    "price": 650,
+    "image": "assets/images/soani/small-tray-mixed-rice.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 20,
+    "name": "سرفيس ممبار",
+    "description": "سرفيس ممبار",
+    "price": 485,
+    "image": "assets/images/soani/mombar-service.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 21,
+    "name": "صينية لوح كتف بتلو + كيلو مشكل بتلو + كيلو كفتة",
+    "description": "لوح الكتف البتلو مع كيلو مشكل و كيلو كفته مشويه على طريقه خلود الخاصه - تكفي من 7ل8 افراد",
+    "price": 3625,
+    "image": "assets/images/soani/tray-veal-shoulder-kofta.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 22,
+    "name": "سرفيس ممبار ومحاشي و ورق عنب",
+    "description": "سرفيس ممبار ومحاشي و ورق عنب",
+    "price": 425,
+    "image": "assets/images/soani/mombar-mahshi-vine-service.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 23,
+    "name": "صينية صغيرة شعرية بالكاجو",
+    "description": "صنية شعرية بالكاجو تكفي من 5ل6 افراد",
+    "price": 640,
+    "image": "assets/images/soani/small-tray-shaariya-cashew.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 24,
+    "name": "سرفيس فتة",
+    "description": "سرفيس فتة",
+    "price": 450,
+    "image": "assets/images/soani/fatta-service.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 25,
+    "name": "صينية صغيرة لوح كتف بتلو",
+    "description": "لوح كتف بتلو يقدم على نصف الصنيه أرز بالكبد و نصف شعريه بالمكسرات - تكفي من 4 ل 5 افراد",
+    "price": 1190,
+    "image": "assets/images/soani/small-tray-veal-shoulder.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 26,
+    "name": "سرفيس أرز بسمتي بالخلطة و المكسرات",
+    "description": "سرفيس أرز بسمتي بالخلطة و المكسرات",
+    "price": 525,
+    "image": "assets/images/soani/basmati-rice-nuts-service.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 27,
+    "name": "صينية صغيرة 2كيلو مشكل بتلو",
+    "description": "2كيلو مشكل بتلو مشوي على طريقه خلود الخاصه يقدم على نصف الصنيه أرز بالكبد و نصف شعريه بالمكسرات",
+    "price": 2750,
+    "image": "assets/images/soani/small-tray-2kg-mixed-veal.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 28,
+    "name": "صينية صغيرة لوح كتف بتلو + كيلو مشكل بتلو",
+    "description": "لوح كتف بتلو مع كيلو مشكل بتلو مشوي على طريقه خلود - تكفي من 4 ل 5 افراد",
+    "price": 2295,
+    "image": "assets/images/soani/small-tray-veal-shoulder-mixed.png",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 29,
+    "name": "صينية فته باللحمه",
+    "description": "صينية فتة بلحم الكندوز تكفى 4 افراد",
+    "price": 1850,
+    "image": "assets/images/soani/fatta-meat-tray.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 30,
+    "name": "صينيه فرخه محشيه + نصف كيلو شيش طاوق + نصف كيلو فراخ فيليه",
+    "description": "فرخة محشية و نصف كيلو شيش و نصف كيلو فراخ فيليه مشوي تقدم على صنيه ارز ابيض تكفى من 4 ل 5 افراد",
+    "price": 1615,
+    "image": "assets/images/soani/stuffed-chicken-tray.jpg",
+    "category": "trays",
+    "hasDiscount": false
+  },
+  {
+    "id": 31,
+    "name": "كفتة وكباب ضانى",
+    "description": "يقدم الكباب الضاني المشوي مع كفته خلود مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/lamb-kebab-kofta.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 32,
+    "name": "كفتة وكباب بتلو",
+    "description": "يقدم الكباب البتلو المشوي مع كفته خلود مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/veal-kebab-kofta.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 33,
+    "name": "كفتة خلود",
+    "description": "أشهر أطباق خلود تقدم الكفته المشويه المصنوعه من أجود انواع اللحوم بخلطته السريه",
+    "price": 0,
+    "image": "assets/images/msawi/kofta-grilled.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 34,
+    "name": "كباب ضانى",
+    "description": "كباب خلود الضاني المميز يقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/lamb-kebab.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 35,
+    "name": "كباب بتلو",
+    "description": "كباب خلود البتلو المميز يقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/veal-kebab.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 36,
+    "name": "ريش ضانى",
+    "description": "ريش خلود الضاني الشهيه تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/lamb-ribs.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 37,
+    "name": "ريش بتلو",
+    "description": "ريش خلود البتلو الشهيه تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/veal-chops.png",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 38,
+    "name": "سجق مشوي",
+    "description": "سجق ضاني بخلطه خلود السريه يقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/grilled-sausage.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 39,
+    "name": "كبده مشوية",
+    "description": "كبده خلود البتلو مشويه الشهيه تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/grilled-liver.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 40,
+    "name": "فليتو ضانى",
+    "description": "عرق ضاني بتتبيلة خلود الغنيه يقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/lamb-fillet.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 41,
+    "name": "نيفة",
+    "description": "لحم رقبه الخرفان الشهي المسلوق والمشوي على الفحم بطريقه خلود الخاصه",
+    "price": 0,
+    "image": "assets/images/msawi/nifa.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 42,
+    "name": "مخاصى و كلاوى",
+    "description": "مخاصي وكلاوي ضاني مشوية تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/sweetbreads-kidneys.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 43,
+    "name": "ستيك مشوي",
+    "description": "شرائح الانتركوت من اللحم البقري مشوية على طريقه خلود الخاصه",
+    "price": 0,
+    "image": "assets/images/msawi/grilled-steak.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 44,
+    "name": "كفتة مشوية و طرب",
+    "description": "تقدم مع سلطة وخبز",
+    "price": 0,
+    "image": "assets/images/msawi/kofta-tarb.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 45,
+    "name": "طرب",
+    "description": "كفته خلود ملفوفه بالدهن و مشويه على الفحم تقدم مع أختيارك من السلطات وعيش خلود الساخن",
+    "price": 0,
+    "image": "assets/images/msawi/tarb.jpg",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 46,
+    "name": "ريش بيت كلاوى ضانى",
+    "description": "يقدم مع سلطة و خبز",
+    "price": 0,
+    "image": "assets/images/msawi/lamb-chops-kidney.png",
+    "category": "grilled",
+    "hasDiscount": false,
+    "priceLabel": "السعر عند الاختيار"
+  },
+  {
+    "id": 47,
+    "name": "ساندوتش كفتة مشوية",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 148,
+    "image": "assets/images/sandwics/grilled-kofta-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 48,
+    "name": "ساندوتش شيش طاووق",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 116,
+    "image": "assets/images/sandwics/shish-tawook-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 49,
+    "name": "ساندوتش كبدة إسكندراني",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 147,
+    "image": "assets/images/sandwics/alexandrian-liver.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 50,
+    "name": "ساندوتش طرب",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 149,
+    "image": "assets/images/sandwics/tarb-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 51,
+    "name": "ساندوتش سجق بلدي",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 147,
+    "image": "assets/images/sandwics/sausage-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 52,
+    "name": "كفته في رغيف",
+    "description": "ساندويتش كفتة مشوبه على الفحم في رغيف بالسلطة البلدي",
+    "price": 148,
+    "image": "assets/images/sandwics/kofta-in-bread.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 53,
+    "name": "ساندوتش دجاج مشوي",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 116,
+    "image": "assets/images/sandwics/grilled-chicken-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 54,
+    "name": "ساندوتش دجاج بانيه",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 116,
+    "image": "assets/images/sandwics/chicken-pane.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 55,
+    "name": "ساندوتش دجاج بانيه مع جبنة موتزاريلا",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 122,
+    "image": "assets/images/sandwics/chicken-pane-mozzarella.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 56,
+    "name": "حواوشى سبايسي",
+    "description": "رغيف عيش بلدى محشو بأجود أنواع اللحوم بخلطه خلود السريه",
+    "price": 133,
+    "image": "assets/images/sandwics/spicy-hawawshi.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 57,
+    "name": "حواوشي خلود",
+    "description": "رغيف عيش بلدى محشو بأجود أنواع اللحوم بخلطه خلود السريه",
+    "price": 133,
+    "image": "assets/images/sandwics/hawawshi.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 58,
+    "name": "ساندوتش كباب",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 166,
+    "image": "assets/images/sandwics/kebab-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  },
+  {
+    "id": 59,
+    "name": "ساندوتش كفتة فراخ",
+    "description": "يقدم في عيش سورى أو بلدي مع أختيارك لأحدى أطباق السلطة المفضلة اليك",
+    "price": 116,
+    "image": "assets/images/sandwics/chicken-kofta-sandwich.jpg",
+    "category": "sandwiches",
+    "hasDiscount": false
+  }
+]

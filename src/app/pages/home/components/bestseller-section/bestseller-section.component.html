@@ -1,0 +1,16 @@
+<section class="bestseller-section">
+  <app-section-header
+    title="الأكثر طلبا من خلود"
+    categoryKey="bestsellers"
+    subtitle="مطعم خلود">
+  </app-section-header>
+  <div class="horizontal-scroll d-flex gap-3 pb-2">
+    <div *ngFor="let product of products" class="bestseller-card flex-shrink-0">
+      <app-product-card
+        [product]="product"
+        [showAddButton]="true"
+        [showDiscount]="false">
+      </app-product-card>
+    </div>
+  </div>
+</section>

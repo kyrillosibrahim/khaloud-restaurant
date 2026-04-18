@@ -1,0 +1,12 @@
+<div class="section-header-wrapper">
+  <div class="subtitle-text" *ngIf="subtitle">{{ subtitle }}</div>
+  <div class="ornament-container">
+    <img src="assets/images/ornament-frame.png" alt="" class="ornament-img">
+    <h2 class="section-title">{{ title }}</h2>
+  </div>
+  <div class="view-all-row" *ngIf="showViewAll">
+    <a [routerLink]="['/category', categoryKey]" class="view-all-link">
+      عرض الكل <i class="fas fa-chevron-left"></i>
+    </a>
+  </div>
+</div>

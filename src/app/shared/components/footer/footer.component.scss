@@ -1,0 +1,65 @@
+@use 'variables' as *;
+
+.site-footer {
+  .footer-top {
+    background-color: $brown-dark;
+    color: $white;
+
+    .footer-links a {
+      color: $white;
+      font-size: 13px;
+      cursor: pointer;
+      transition: color 0.3s;
+      &:hover {
+        color: $golden-orange;
+      }
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #111;
+      color: $white;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: opacity 0.3s;
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
+    .social-label {
+      font-size: 13px;
+      color: $white;
+    }
+
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: $white;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      &:hover {
+        background-color: $golden-orange;
+      }
+    }
+  }
+
+  .footer-bottom {
+    background-color: #2e1f14;
+    color: $white;
+    font-size: 13px;
+
+    .golden {
+      color: $golden-orange;
+    }
+  }
+}

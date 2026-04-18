@@ -1,0 +1,22 @@
+<div class="category-page section-container">
+  <app-section-header
+    [title]="categoryTitle"
+    [showViewAll]="false"
+    subtitle="مطعم خلود">
+  </app-section-header>
+
+  <div class="row g-3">
+    <div *ngFor="let product of products"
+         class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <app-product-card
+        [product]="product"
+        [showAddButton]="true"
+        [showDiscount]="product.hasDiscount">
+      </app-product-card>
+    </div>
+  </div>
+
+  <div *ngIf="products.length === 0" class="text-center py-5">
+    <p class="text-muted">لا توجد منتجات في هذا القسم</p>
+  </div>
+</div>

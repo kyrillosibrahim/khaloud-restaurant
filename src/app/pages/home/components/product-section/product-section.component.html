@@ -1,0 +1,17 @@
+<section class="product-section">
+  <app-section-header
+    [title]="title"
+    [categoryKey]="categoryKey"
+    subtitle="مطعم خلود">
+  </app-section-header>
+  <div class="row g-3">
+    <div *ngFor="let product of products | slice:0:limit"
+         class="col-12 col-sm-6 col-md-4 col-lg-fifth">
+      <app-product-card
+        [product]="product"
+        [showAddButton]="showAddButton"
+        [showDiscount]="showDiscount">
+      </app-product-card>
+    </div>
+  </div>
+</section>

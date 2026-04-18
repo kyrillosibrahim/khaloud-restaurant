@@ -1,0 +1,78 @@
+@use 'variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family-ar;
+  background-color: $light-gray;
+  direction: rtl;
+  text-align: right;
+  font-size: $font-size-base;
+  color: $text-dark;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.btn-golden {
+  background-color: $golden-orange;
+  color: $white;
+  border: none;
+  border-radius: $border-radius-btn;
+  padding: 8px 24px;
+  font-family: $font-family-ar;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: inline-block;
+  &:hover {
+    background-color: $golden-hover;
+    color: $white;
+  }
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 15px;
+}
+
+.col-lg-fifth {
+  @media (min-width: 992px) {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+.horizontal-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  &::-webkit-scrollbar {
+    height: 6px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: $golden-orange;
+    border-radius: 3px;
+  }
+}
+
+swiper-container {
+  width: 100%;
+}
+
+swiper-container::part(button-prev),
+swiper-container::part(button-next) {
+  background-color: $white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: $card-shadow;
+  color: $text-dark;
+  --swiper-navigation-size: 18px;
+}

@@ -1,0 +1,143 @@
+@use 'variables' as *;
+
+.cart-page {
+  .cart-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: $golden-orange;
+
+    i {
+      margin-left: 8px;
+    }
+  }
+
+  .add-more-link {
+    color: $golden-orange;
+    font-weight: 600;
+    font-size: 14px;
+    i {
+      margin-left: 4px;
+    }
+    &:hover {
+      color: $golden-hover;
+    }
+  }
+
+  .cart-item-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: $white;
+    padding: 16px;
+    border-radius: $border-radius-card;
+    box-shadow: $card-shadow;
+
+    @media (max-width: 576px) {
+      flex-wrap: wrap;
+    }
+
+    .cart-item-img {
+      width: 100px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .cart-item-info {
+      h4 {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+    }
+
+    .cart-item-price {
+      font-weight: 700;
+      font-size: 16px;
+      white-space: nowrap;
+    }
+
+    .quantity-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .qty-btn {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        font-size: 12px;
+        background-color: $golden-orange;
+        color: $white;
+        transition: background-color 0.3s;
+
+        &:hover {
+          background-color: $golden-hover;
+        }
+      }
+
+      .qty-value {
+        font-weight: 700;
+        font-size: 16px;
+        min-width: 20px;
+        text-align: center;
+      }
+
+      .delete-btn {
+        background: none;
+        border: none;
+        color: $medium-gray;
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px;
+        transition: color 0.3s;
+
+        &:hover {
+          color: $danger;
+        }
+      }
+    }
+  }
+
+  .summary-card {
+    background: $white;
+    padding: 20px;
+    border-radius: $border-radius-card;
+    box-shadow: $card-shadow;
+    position: sticky;
+    top: 80px;
+
+    h4 {
+      font-size: 16px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .add-more-box {
+      border: 1px dashed #ddd;
+      border-radius: 8px;
+      padding: 16px;
+
+      .add-more-inner {
+        color: $golden-orange;
+        i {
+          font-size: 24px;
+          display: block;
+          margin-bottom: 8px;
+        }
+      }
+    }
+  }
+
+  .empty-cart {
+    h3 {
+      color: $text-dark;
+      font-weight: 700;
+    }
+  }
+}
