@@ -1,59 +1,51 @@
-# TempletResturant
+# Khaloud Restaurant
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.23.
+A restaurant ordering website with a menu, category pages, a persistent cart, and checkout, built from a static JSON menu.
 
-## Development server
+![Angular](https://img.shields.io/badge/Angular-19.2-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Swiper](https://img.shields.io/badge/Swiper-12-6332F6?style=flat-square&logo=swiper&logoColor=white)
+![SweetAlert2](https://img.shields.io/badge/SweetAlert2-11-F27474?style=flat-square)
+![RxJS](https://img.shields.io/badge/RxJS-7.8-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 
-To start a local development server, run:
+## Features
+
+- Home page with a hero swiper, offers, and best-seller sections
+- Category pages (`/category/:categoryKey`) driven by `src/assets/data/products.json`
+- Product cards with prices, old prices, and discount percentages
+- Shopping cart with quantity updates, totals, and a mobile cart bar; the cart persists in `localStorage`
+- Checkout page
+- Arabic menu content
+
+## Tech Stack
+
+- Angular 19 (NgModule-based)
+- TypeScript 5.7, RxJS 7.8
+- Bootstrap 5.3, Swiper 12, SweetAlert2
+
+## Getting Started
 
 ```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open `http://localhost:4200`.
 
-## Code scaffolding
+## Project Structure
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+src/app/
+  core/       models and services (cart, products)
+  pages/      home, category, cart, checkout
+  shared/     header, footer, product card, mobile cart bar, ...
+src/assets/data/products.json   menu data
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Author
 
-```bash
-ng generate --help
-```
+**Kyrillos Ibrahim** - Front-End Developer (Angular)
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- GitHub: [@kyrillosibrahim](https://github.com/kyrillosibrahim)
+- LinkedIn: [Kyrillos Ibrahim](https://www.linkedin.com/in/kyrillos-ibrahim-259217255/)
